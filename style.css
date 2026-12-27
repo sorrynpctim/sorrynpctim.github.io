@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -320,6 +321,8 @@ body {
 
 /* APP ICON ANIMATIONS */
 
+/* Instagram - Left */
+
 #instagram-icon {
   transform: translate(-50px, -50px);
   opacity: 0;
@@ -330,6 +333,8 @@ body {
   transform: translate(0, 0);
   opacity: 1;
 }
+
+/* YouTube - Left */
 
 #youtube-icon {
   transform: translate(-50px, -50px);
@@ -342,6 +347,8 @@ body {
   opacity: 1;
 }
 
+/* Camera - Right */
+
 #camera-icon {
   transform: translate(50px, -50px);
   opacity: 0;
@@ -352,6 +359,8 @@ body {
   transform: translate(0, 0);
   opacity: 1;
 }
+
+/* BlackBerry - Right */
 
 #blackberry-logo {
   border-radius: 0px;
@@ -368,6 +377,22 @@ body {
   opacity: 1;
 }
 
+/* null - Left */
+
+#null-icon {
+  transform: translate(-50px, -50px);
+  opacity: 0;
+  transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+}
+
+#null-icon.slide-in,
+#instagram-icon.slide-in ~ #null-icon {
+  transform: translate(0, 0);
+  opacity: 1;
+}
+
+/* Placeholder */
+
 #placeholder {
   transform: translate(50px, -50px);
   opacity: 0;
@@ -377,6 +402,12 @@ body {
 #placeholder.slide-in {
   transform: translate(0, 0);
   opacity: 1;
+}
+
+/* Hide placeholder when it has no image */
+
+#placeholder:has(img[src=""]) {
+  visibility: hidden;
 }
 
 /* FADE ANIMATIONS */
